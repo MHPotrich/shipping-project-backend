@@ -1,8 +1,9 @@
-const { describe, expect, test } = require("@jest/globals");
-const id_generator = require("../src/utils/id_generator.ts");
+import { test, describe } from "node:test";
+import assert from "node:assert/strict";
+import IdGenerator from "../build/util/id_generator.js";
 
 describe("util - id_generator", () => {
 	test("Generate id", () => {
-		expect(id_generator).toBeGreaterThan(0);
+		assert(IdGenerator.generateId() > 0);
 	});
 });
