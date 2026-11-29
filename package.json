@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "jest",
+    "test": "node --test",
     "build": "tsc",
     "start": "node ./build/index.js"
   },
@@ -22,7 +22,6 @@
   "homepage": "https://github.com/MHPotrich/shipping-project-backend#readme",
   "devDependencies": {
     "@types/node": "^22.13.1",
-    "jest": "^29.7.0",
     "typescript": "^5.7.3"
   },
   "dependencies": {
